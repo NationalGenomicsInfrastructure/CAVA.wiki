@@ -17,7 +17,8 @@
             hash on).
 
 ### Example run
-todo
+To try CAVA, download the CAVA perl code:
+         `git clone https://github.com/NationalGenomicsInfrastructure/CAVA.git`
 ### Output format
 todo
 
