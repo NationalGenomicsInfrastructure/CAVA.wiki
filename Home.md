@@ -31,6 +31,12 @@ The example file contains PacBio reads spanning the BCR-ABL1 fusion gene from th
 
    `F359C: GTACCTGGAGAAGAAAAACT[T/G]CATCCACAGAGATCTTGCTG` 
 
+Now, we can run CAVA on these mutations:
+
+   `./cava.pl -f bcr-abl1_testdata_reads_of_insert_filtered.fasta -m GCCCCCGTTCTATATCATCA[C/T]TGAGTTCATGACCTACGGGA #T315I`
+
+
+
 ### Output format
 todo
 
