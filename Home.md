@@ -25,7 +25,7 @@ Next, unpack the example file:
 
  `gunzip bcr-abl1_testdata_reads_of_insert_filtered.fasta.gz`
 
-The example file contains PacBio reads spanning the BCR-ABL1 fusion gene from the study [Cavelier et al., 2015](http://www.biomedcentral.com/1471-2407/15/45). This particular sample contains two TKI resistance mutations in the BCR-ABL1 gene T315I and F359C. To investigate these mutations, we first need to construct query sequences that represents the two mutations. Here we do this by adding +-20bp bases surrounding the mutation positions:
+The example file contains PacBio reads spanning the BCR-ABL1 fusion gene from [Cavelier et al., 2015](http://www.biomedcentral.com/1471-2407/15/45). This sample contains two TKI resistance mutations BCR-ABL1 gene, T315I and F359C. To investigate these mutations, we first need to extract query sequences. Here we do this by adding +-20bp bases surrounding each mutation:
 
  `T315I: GCCCCCGTTCTATATCATCA[C/T]TGAGTTCATGACCTACGGGA`
 
@@ -37,7 +37,6 @@ Now, we can run CAVA on these mutations:
 
  `./cava.pl -f bcr-abl1_testdata_reads_of_insert_filtered.fasta -m GTACCTGGAGAAGAAAAACT[T/G]CATCCACAGAGATCTTGCTG #F359C`
 
-
 ### Output format
 The two runs above gives the following results:
 ```
@@ -46,22 +45,33 @@ GTACCTGGAGAAGAAAAACT[T/G]CATCCACAGAGATCTTGCTG 5742 119  15 0.0202518720217835 60
 ```
 There are 13 columns in the output:
 ```
-- col1: mutation sequence
-- col2: number reference reads, forward
-- col3: number alternative reads, forward
-- col4: number other reads, forward
-- col5: frequency of alternative reads, forward
-- col6: number reference reads, reverse complement
-- col7: number alternative reads, reverse complement
-- col8: number other reads, reverse complement
-- col9: frequency of alternative reads, reverse complement
-- col10: number reference reads, total
-- col11: number alternative reads, total
-- col12: number other reads, total
-- col13: frequency of alternative reads, total
+  1: mutation sequence
+  2: number reference reads, forward
+  3: number alternative reads, forward
+  4: number other reads, forward
+  5: frequency of alternative reads, forward
+  6: number reference reads, reverse complement
+  7: number alternative reads, reverse complement
+  8: number other reads, reverse complement
+  9: frequency of alternative reads, reverse complement
+ 10: number reference reads, total
+ 11: number alternative reads, total
+ 12: number other reads, total
+ 13: frequency of alternative reads, total
 ```
-In the above example T315 is found at a frequency of 57.2%, while F359C is present at a frequency of 2.2%. 
+The results show that T315 is found at a frequency of 57.2%, and F359C is present at 2.2%. 
 
-To analyze the reads in more detail, for example to study the clonal distribution of mutations instead run the cava command using the -d flag. This will produce more detailed output on the format:
+To analyze the reads in more detail, instead run the cava command using the -d flag. This will produce more detailed output on the format:
+```
+m131106_074947_42203_c100596652550000001823108505221466_s1_p0/17323/ccs	TCCCGTAGGTCATGAACTCAATGATGATATAGAACGGGGGC	alt_rev	0
+m131106_074947_42203_c100596652550000001823108505221466_s1_p0/134509/ccs	TCCCGTAGGTCATGAACTCAGTGATGATATAGAACGGGGGC	ref_rev	0
+m131106_074947_42203_c100596652550000001823108505221466_s1_p0/145302/ccs	GCCCCCGTTCTATATCATCACTGAGTTCATGACCTACGGGA	ref_fwd	0
+m131106_074947_42203_c100596652550000001823108505221466_s1_p0/52008/ccs	TCCCGTAGGTCATGAACTCAATGATGATATAGAACGGGGGC	alt_rev	0
+m131106_074947_42203_c100596652550000001823108505221466_s1_p0/138784/ccs	TCCCGTAGGTCATGAACTCAGTGATGATATAGAACGGGGGC	ref_rev	0
+m131106_074947_42203_c100596652550000001823108505221466_s1_p0/126326/ccs	TCCCGTAGGTCATGAACTCAATGATGATATAGAACGGGGGC	alt_rev	0
+m131106_074947_42203_c100596652550000001823108505221466_s1_p0/128179/ccs	GCCCCCGTTCTATATCATCACTGAGTTCATGACCTACGGGA	ref_fwd	0
+...
+```
+
 
  
