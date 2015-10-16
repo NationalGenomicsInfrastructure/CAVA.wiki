@@ -46,18 +46,22 @@ GTACCTGGAGAAGAAAAACT[T/G]CATCCACAGAGATCTTGCTG 5742 119  15 0.0202518720217835 60
 ```
 There are 13 columns in the output:
 ```
-col1: mutation sequence
-col2: number reference reads, forward
-col3: number alternative reads, forward
-col4: number other reads, forward
-col5: frequency of alternative reads, forward
-col6: number reference reads, reverse complement
-col7: number alternative reads, reverse complement
-col8: number other reads, reverse complement
-col9: frequency of alternative reads, reverse complement
-col10: number reference reads, total
-col11: number alternative reads, total
-col12: number other reads, total
-col13: frequency of alternative reads, total
+- col1: mutation sequence
+- col2: number reference reads, forward
+- col3: number alternative reads, forward
+- col4: number other reads, forward
+- col5: frequency of alternative reads, forward
+- col6: number reference reads, reverse complement
+- col7: number alternative reads, reverse complement
+- col8: number other reads, reverse complement
+- col9: frequency of alternative reads, reverse complement
+- col10: number reference reads, total
+- col11: number alternative reads, total
+- col12: number other reads, total
+- col13: frequency of alternative reads, total
 ```
+In the above example T315 is found at a frequency of 57.2%, while F359C is present at a frequency of 2.2%. 
 
+To analyze the reads in more detail, for example to study the clonal distribution of mutations instead run the cava command using the -d flag. This will produce more detailed output on the format:
+
+ 
