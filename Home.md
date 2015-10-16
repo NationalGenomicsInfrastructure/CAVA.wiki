@@ -44,5 +44,20 @@ The two runs above gives the following results:
 GCCCCCGTTCTATATCATCA[C/T]TGAGTTCATGACCTACGGGA 2800 3741 1  0.571843472944054  2965 3964 0  0.57208832443354   5765  7705 1  0.57196941578205
 GTACCTGGAGAAGAAAAACT[T/G]CATCCACAGAGATCTTGCTG 5742 119  15 0.0202518720217835 6062 144  17 0.0231399646472762 11804 263  32 0.0217373336639392
 ```
-
+There are 13 columns in the output:
+```
+col1: mutation sequence
+col2: number reference reads, forward
+col3: number alternative reads, forward
+col4: number other reads, forward
+col5: frequency of alternative reads, forward
+col6: number reference reads, reverse complement
+col7: number alternative reads, reverse complement
+col8: number other reads, reverse complement
+col9: frequency of alternative reads, reverse complement
+col10: number reference reads, total
+col11: number alternative reads, total
+col12: number other reads, total
+col13: frequency of alternative reads, total
+```
 
