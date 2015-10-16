@@ -25,8 +25,7 @@ Next, unpack the example file:
 
  `gunzip bcr-abl1_testdata_reads_of_insert_filtered.fasta.gz`
 
-```
-The example file contains PacBio reads spanning the BCR-ABL1 fusion gene from the study [Cavelier et al., 2015](http://www.biomedcentral.com/1471-2407/15/45). This particular sample contains two TKI resistance mutations in the BCR-ABL1 gene T315I and F359C. To investigate these mutations, we first need to construct query sequences that represents the two mutations. Here we do this by adding +-20bp bases surrounding the mutation positions:```
+The example file contains PacBio reads spanning the BCR-ABL1 fusion gene from the study [Cavelier et al., 2015](http://www.biomedcentral.com/1471-2407/15/45). This particular sample contains two TKI resistance mutations in the BCR-ABL1 gene T315I and F359C. To investigate these mutations, we first need to construct query sequences that represents the two mutations. Here we do this by adding +-20bp bases surrounding the mutation positions:
 
  `T315I: GCCCCCGTTCTATATCATCA[C/T]TGAGTTCATGACCTACGGGA`
 
@@ -41,6 +40,7 @@ Now, we can run CAVA on these mutations:
 
 ### Output format
 The T315I run above gives the following line as result:
-`GCCCCCGTTCTATATCATCA[C/T]TGAGTTCATGACCTACGGGA	2800	3741	1	0.571843472944054	2965	3964	0	0.57208832443354	5765	7705	1	0.57196941578205`
+```
+GCCCCCGTTCTATATCATCA[C/T]TGAGTTCATGACCTACGGGA	2800	3741	1	0.571843472944054	2965	3964	0	0.57208832443354	5765	7705	1	0.57196941578205```
 
 
