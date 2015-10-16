@@ -39,6 +39,7 @@ Now, we can run CAVA on these mutations:
 
 
 ### Output format
-todo
+The T315I run above gives the following line as result:
+`GCCCCCGTTCTATATCATCA[C/T]TGAGTTCATGACCTACGGGA	2800	3741	1	0.571843472944054	2965	3964	0	0.57208832443354	5765	7705	1	0.57196941578205`
 
 
