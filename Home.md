@@ -72,6 +72,13 @@ m131106_074947_42203_c100596652550000001823108505221466_s1_p0/126326/ccs TCCCGTA
 m131106_074947_42203_c100596652550000001823108505221466_s1_p0/128179/ccs GCCCCCGTTCTATATCATCACTGAGTTCATGACCTACGGGA ref_fwd 0
 ...
 ```
-
+Every matching read is represented by a line in this detailed output format and 4 columns:
+```
+  1: read ID (taken from header in FASTA file)
+  2: matching sequence within read (match to query sequence)
+  3: match type (reference fwd/rev, or alternative fwd/rev)
+  4: number of single base mismatches when comparing read sequence to query sequence
+```
+By producing this detailed file format for both T315I and F359C it is simple to study the clonal composition of mutations within each read, just by matching read IDs from both files. 
 
  
