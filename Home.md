@@ -23,18 +23,19 @@ To try CAVA, download the CAVA perl code:
 
 Next, unpack the example file: 
 
-   `gunzip bcr-abl1_testdata_reads_of_insert_filtered.fasta.gz`
+ `gunzip bcr-abl1_testdata_reads_of_insert_filtered.fasta.gz`
 
 The example file contains PacBio reads spanning the BCR-ABL1 fusion gene from the study [Cavelier et al., 2015](http://www.biomedcentral.com/1471-2407/15/45). This particular sample contains two TKI resistance mutations in the BCR-ABL1 gene T315I and F359C. To investigate these mutations, we first need to construct query sequences that represents the two mutations. Here we do this by adding +-20bp bases surrounding the mutation positions:
 
-   `T315I: GCCCCCGTTCTATATCATCA[C/T]TGAGTTCATGACCTACGGGA`
+ `T315I: GCCCCCGTTCTATATCATCA[C/T]TGAGTTCATGACCTACGGGA`
 
-   `F359C: GTACCTGGAGAAGAAAAACT[T/G]CATCCACAGAGATCTTGCTG` 
+ `F359C: GTACCTGGAGAAGAAAAACT[T/G]CATCCACAGAGATCTTGCTG` 
 
 Now, we can run CAVA on these mutations:
 
-   `./cava.pl -f bcr-abl1_testdata_reads_of_insert_filtered.fasta -m GCCCCCGTTCTATATCATCA[C/T]TGAGTTCATGACCTACGGGA #T315I`
+ `./cava.pl -f bcr-abl1_testdata_reads_of_insert_filtered.fasta -m GCCCCCGTTCTATATCATCA[C/T]TGAGTTCATGACCTACGGGA`
 
+ `./cava.pl -f bcr-abl1_testdata_reads_of_insert_filtered.fasta -m GTACCTGGAGAAGAAAAACT[T/G]CATCCACAGAGATCTTGCTG`
 
 
 ### Output format
